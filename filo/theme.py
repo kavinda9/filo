@@ -1,0 +1,38 @@
+"""Colours and styles used across FILO."""
+
+STYLE = """
+QMainWindow, #page {
+    background: #f6f5ff;
+}
+#pageTitle {
+    color: #14123f;
+    font-size: 30px;
+    font-weight: bold;
+}
+#sidebar {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #26247a, stop:1 #191750);
+}
+#sidebar QPushButton {
+    color: #e8e6ff;
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    padding: 0 18px;
+    min-height: 52px;
+    text-align: left;
+    font-size: 15px;
+}
+#sidebar QPushButton:hover {
+    background: rgba(255, 255, 255, 25);
+}
+#sidebar QPushButton:checked {
+    color: white;
+    font-weight: bold;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #7440ff, stop:1 #5326e8);
+}
+#divider {
+    background: rgba(255, 255, 255, 60);
+}
+"""
