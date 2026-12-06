@@ -4,6 +4,7 @@ from PySide6.QtWidgets import (
     QHBoxLayout, QLabel, QMainWindow, QStackedWidget, QVBoxLayout, QWidget,
 )
 
+from filo.home_page import HomePage
 from filo.sidebar import ALL_PAGES, Sidebar
 from filo.theme import STYLE
 
@@ -19,7 +20,10 @@ class MainWindow(QMainWindow):
         sidebar = Sidebar()
         pages = QStackedWidget()
         for name in ALL_PAGES:
-            pages.addWidget(self._placeholder(name))
+            if name == "Home":
+                pages.addWidget(HomePage())
+            else:
+                pages.addWidget(self._placeholder(name))
         sidebar.page_selected.connect(pages.setCurrentIndex)
 
         root = QWidget()
