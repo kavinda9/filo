@@ -35,4 +35,28 @@ QMainWindow, #page {
 #divider {
     background: rgba(255, 255, 255, 60);
 }
+#cardTitle {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+#cardCaption {
+    color: white;
+    font-size: 15px;
+}
+#actionTile {
+    background: rgba(255, 255, 255, 225);
+    border: none;
+    border-radius: 18px;
+    text-align: left;
+}
+#actionTile:hover {
+    background: white;
+}
+#actionText {
+    color: #14123f;
+    font-size: 13px;
+    font-weight: 600;
+    background: transparent;
+}
 """
