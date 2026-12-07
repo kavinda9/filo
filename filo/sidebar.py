@@ -44,6 +44,11 @@ class Sidebar(QFrame):
         self._group.idClicked.connect(self.page_selected)
         self._group.button(0).setChecked(True)
 
+    def select_page(self, index: int) -> None:
+        """Highlight a page button and tell the window to open that page."""
+        self._group.button(index).setChecked(True)
+        self.page_selected.emit(index)
+    
     def _logo(self) -> QLabel:
         label = QLabel()
         label.setAlignment(Qt.AlignCenter)
