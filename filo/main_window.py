@@ -13,15 +13,18 @@ class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
         self.setWindowTitle("FILO")
-        self.resize(1280, 760)
-        self.setMinimumSize(1000, 640)
+        self.resize(1400, 800)
+        self.setMinimumSize(1320, 720)
         self.setStyleSheet(STYLE)
 
         sidebar = Sidebar()
         pages = QStackedWidget()
         for name in ALL_PAGES:
             if name == "Home":
-                pages.addWidget(HomePage())
+                home = HomePage()
+                home.page_requested.connect(
+                    lambda page: sidebar.select_page(ALL_PAGES.index(page)))
+                pages.addWidget(home)
             else:
                 pages.addWidget(self._placeholder(name))
         sidebar.page_selected.connect(pages.setCurrentIndex)
