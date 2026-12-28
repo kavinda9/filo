@@ -8,7 +8,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from filo.art_icons import art_pixmap
+from filo.icons import art_pixmap
 
 # (label, icon, page opened when clicked)
 ACTIONS = [
