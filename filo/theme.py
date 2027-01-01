@@ -59,4 +59,14 @@ QMainWindow, #page {
     font-weight: 600;
     background: transparent;
 }
+#storageTitle {
+    color: #14123f;
+    font-size: 19px;
+    font-weight: bold;
+}
+#legendValue {
+    color: #14123f;
+    font-size: 14px;
+    background: transparent;
+}
 """
