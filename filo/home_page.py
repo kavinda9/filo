@@ -4,6 +4,7 @@ from PySide6.QtWidgets import QHBoxLayout, QVBoxLayout, QWidget
 
 from filo.home_header import HomeHeader
 from filo.scan_card import ScanCard
+from filo.storage_card import StorageCard
 
 
 class HomePage(QWidget):
@@ -23,6 +24,8 @@ class HomePage(QWidget):
         row.setContentsMargins(40, 0, 40, 0)
         scan_card = ScanCard()
         scan_card.page_requested.connect(self.page_requested)
-        row.addWidget(scan_card)
+        row.setSpacing(20)
+        row.addWidget(scan_card, 1)
+        row.addWidget(StorageCard())
         layout.addLayout(row)
         layout.addStretch()
