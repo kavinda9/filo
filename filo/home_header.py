@@ -8,8 +8,8 @@ from PySide6.QtWidgets import QWidget
 
 from filo.resources import asset_path
 
-HEIGHT = 230
-LEFT = 40
+HEIGHT = 210
+LEFT = 32
 ART_WIDTH = 430
 
 DARK = QColor("#14123f")

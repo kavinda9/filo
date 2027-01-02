@@ -105,7 +105,7 @@ class ScanCard(QFrame):
     def __init__(self) -> None:
         super().__init__()
         self.setObjectName("scanCard")
-        self.setMinimumHeight(352)
+        self.setMinimumHeight(330)
 
         layout = QHBoxLayout(self)
         layout.setContentsMargins(24, 28, 24, 24)

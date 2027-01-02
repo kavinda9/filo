@@ -69,4 +69,63 @@ QMainWindow, #page {
     font-size: 14px;
     background: transparent;
 }
+#smallCardTitle {
+    color: #14123f;
+    font-size: 19px;
+    font-weight: bold;
+}
+#linkButton {
+    color: #5a1fe8;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+#linkButton:hover {
+    color: #3b0fb5;
+}
+#emptyNote {
+    color: #6b6990;
+    font-size: 14px;
+    background: transparent;
+}
+#rowName {
+    color: #14123f;
+    font-size: 15px;
+    font-weight: 600;
+    background: transparent;
+}
+#rowTime {
+    color: #6b6990;
+    font-size: 12px;
+    background: transparent;
+}
+#insightText {
+    color: #14123f;
+    font-size: 15px;
+    background: transparent;
+}
+#promoTitle {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    background: transparent;
+}
+#promoText {
+    color: #dcd6ff;
+    font-size: 13px;
+    background: transparent;
+}
+#outlineButton {
+    color: white;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 170);
+    border-radius: 18px;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+#outlineButton:hover {
+    background: rgba(255, 255, 255, 30);
+}
 """

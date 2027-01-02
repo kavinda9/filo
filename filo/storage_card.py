@@ -97,7 +97,7 @@ class StorageCard(QFrame):
         super().__init__()
         self.setObjectName("storageCard")
         self.setFixedWidth(320)
-        self.setMinimumHeight(352)
+        self.setMinimumHeight(330)
         self.setAccessibleName("Storage Overview")
 
         layout = QVBoxLayout(self)
